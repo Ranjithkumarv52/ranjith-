@@ -46,11 +46,11 @@ export default function AboutPage() {
             <div className="rounded-lg overflow-hidden shadow-lg">
                 <Image
                     src="https://placehold.co/600x400.png"
-                    alt="Person planning their career"
+                    alt="Person working on a laptop"
                     width={600}
                     height={400}
                     className="w-full h-auto object-cover"
-                    data-ai-hint="career planning"
+                    data-ai-hint="working laptop"
                 />
             </div>
         </div>
