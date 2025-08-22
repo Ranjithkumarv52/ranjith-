@@ -17,7 +17,7 @@ export default function ProfilePage() {
         <CardHeader className="bg-muted/30">
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center">
             <div>
-              <CardTitle className="text-3xl">Jane Doe</CardTitle>
+              <CardTitle className="text-3xl">Ranjith</CardTitle>
               <CardDescription className="text-lg">Full-Stack Developer</CardDescription>
             </div>
             <div className="mt-4 sm:mt-0 text-sm text-muted-foreground space-y-1 text-left sm:text-right">
