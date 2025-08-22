@@ -39,7 +39,7 @@ const prompt = ai.definePrompt({
   name: 'careerSuggestionPrompt',
   input: {schema: CareerSuggestionInputSchema},
   output: {schema: CareerSuggestionOutputSchema},
-  prompt: `You are a career counselor. Given the following information about a user, provide 2-3 career suggestions with brief explanations.
+  prompt: `You are a career counselor. Given the following information about a user, provide 2 career suggestions with brief explanations.
 
 User Name: {{{name}}}
 User Age: {{{age}}}
