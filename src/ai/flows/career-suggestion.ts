@@ -47,7 +47,7 @@ Education Level: {{{educationLevel}}}
 Skills: {{{skills}}}
 Interests: {{{interests}}}
 
-Format the output as a JSON array of objects. Each object should have a 'career' field and an 'explanation' field.
+Format the output as a JSON object with a 'suggestions' key, which contains an array of objects. Each object in the array should have a 'career' field and an 'explanation' field.
 `,
 });
 
