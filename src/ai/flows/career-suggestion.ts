@@ -51,19 +51,19 @@ Interests: {{{interests}}}
     safetySettings: [
       {
         category: 'HARM_CATEGORY_HATE_SPEECH',
-        threshold: 'BLOCK_ONLY_HIGH',
+        threshold: 'BLOCK_NONE',
       },
       {
         category: 'HARM_CATEGORY_DANGEROUS_CONTENT',
-        threshold: 'BLOCK_ONLY_HIGH',
+        threshold: 'BLOCK_NONE',
       },
       {
         category: 'HARM_CATEGORY_HARASSMENT',
-        threshold: 'BLOCK_ONLY_HIGH',
+        threshold: 'BLOCK_NONE',
       },
       {
         category: 'HARM_CATEGORY_SEXUALLY_EXPLICIT',
-        threshold: 'BLOCK_ONLY_HIGH',
+        threshold: 'BLOCK_NONE',
       },
     ],
   },
@@ -76,7 +76,14 @@ const careerSuggestionFlow = ai.defineFlow(
     outputSchema: CareerSuggestionOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
-    return output!;
+    try {
+      const {output} = await prompt(input);
+      // Ensure we return a valid object, even if the output is nullish
+      return output || {suggestions: []};
+    } catch (error) {
+      console.error('Error in careerSuggestionFlow:', error);
+      // On error, return an empty list of suggestions to prevent crashing.
+      return {suggestions: []};
+    }
   }
 );
