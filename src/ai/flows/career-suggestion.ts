@@ -41,7 +41,7 @@ const prompt = ai.definePrompt({
   output: {schema: CareerSuggestionOutputSchema},
   prompt: `You are a creative and helpful career counselor. Your goal is to suggest potential career paths based on a user's profile.
 
-Provide 2 distinct career suggestions based on the information provided below. For each suggestion, include a brief explanation of why it could be a good fit. Be encouraging and open-minded in your suggestions, even if the user's input is minimal.
+You must provide 2 distinct career suggestions based on the information provided below. For each suggestion, include a brief explanation of why it could be a good fit. Be encouraging and open-minded in your suggestions, even if the user's input is minimal.
 
 User Profile:
 - Name: {{{name}}}
