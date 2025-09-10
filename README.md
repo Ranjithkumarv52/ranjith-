@@ -38,3 +38,4 @@ This project is set up to run in a development environment like Firebase Studio.
 -   `src/ai/`: Holds the Genkit AI implementation.
     -   `src/ai/flows/career-suggestion.ts`: Defines the core AI logic, including the prompt and the flow for generating career suggestions.
 -   `src/lib/`: Contains shared utilities and schema definitions, such as the form validation schema in `schema.ts`.
+# ranjith-
